@@ -1,0 +1,78 @@
+{
+  "name": "alfabeach-monorepo",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/alfabeach-monorepo/src",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@angular-devkit/build-angular:application",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/apps/alfabeach-monorepo",
+        "index": "apps/alfabeach-monorepo/src/index.html",
+        "browser": "apps/alfabeach-monorepo/src/main.ts",
+        "polyfills": ["zone.js"],
+        "tsConfig": "apps/alfabeach-monorepo/tsconfig.app.json",
+        "assets": [
+          "apps/alfabeach-monorepo/src/favicon.ico",
+          "apps/alfabeach-monorepo/src/assets"
+        ],
+        "styles": ["apps/alfabeach-monorepo/src/styles.css"],
+        "scripts": []
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "1mb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "2kb",
+              "maximumError": "4kb"
+            }
+          ],
+          "outputHashing": "all"
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true
+        }
+      },
+      "defaultConfiguration": "production"
+    },
+    "serve": {
+      "executor": "@angular-devkit/build-angular:dev-server",
+      "configurations": {
+        "production": {
+          "buildTarget": "alfabeach-monorepo:build:production"
+        },
+        "development": {
+          "buildTarget": "alfabeach-monorepo:build:development"
+        }
+      },
+      "defaultConfiguration": "development"
+    },
+    "extract-i18n": {
+      "executor": "@angular-devkit/build-angular:extract-i18n",
+      "options": {
+        "buildTarget": "alfabeach-monorepo:build"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    },
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "options": {
+        "jestConfig": "apps/alfabeach-monorepo/jest.config.ts"
+      }
+    }
+  }
+}
