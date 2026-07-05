@@ -1,0 +1,83 @@
+button {
+  background: var(--ab-primary-color, #2d5bff);
+  color: var(--ab-white, #fff);
+  padding: 0.75rem 2rem 0.75rem 2rem;
+  border-radius: var(--ab-border-radius-botao, 0.5rem);
+  border: none;
+  letter-spacing: 0.02em;
+  text-align: center;
+  transition: color 0.3s, background-color 0.3s;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+button:focus {
+  outline-color: var(--ab-focus-color, #af4bfe);
+}
+
+button.primary:hover {
+  background: var(--ab-hover-color, #1b4af0);
+  color: var(--ab-white, #fff);
+}
+
+button.primary:active {
+  background: var(--ab-click-color, #002ed0);
+  color: var(--ab-white, #fff);
+}
+
+button.primary:disabled {
+  background: var(--ab-disabled-bg, #efefef);
+  color: var(--ab-disabled-text, #8a8a8a);
+}
+
+button.secondary {
+  background: var(--ab-quaternary-color, #ecf0ff);
+  color: var(--ab-primary-color, #2d5bff);
+}
+
+button.secondary:hover {
+  background: var(--ab-hover-color, #1b4af0);
+  color: var(--ab-white, #fff);
+}
+
+button.secondary:active {
+  background: var(--ab-click-color, #002ed0);
+  color: var(--ab-white, #fff);
+}
+
+button.secondary:disabled {
+  background: var(--ab-disabled-bg, #efefef);
+  color: var(--ab-disabled-text, #8a8a8a);
+}
+
+button.tertiary {
+  background: var(--ab-white, #fff);
+  color: var(--ab-primary-color, #2d5bff);
+}
+
+button.tertiary:hover {
+  background: var(--ab-white, #fff);
+  color: var(--ab-hover-color, #1b4af0);
+}
+
+button.tertiary:active {
+  background: var(--ab-white, #fff);
+  color: var(--ab-click-color, #002ed0);
+}
+
+button.tertiary:disabled {
+  background: var(--ab-white, #fff);
+  color: var(--ab-disabled-text, #8a8a8a);
+}
+
+.violet {
+  --ab-primary-color: #af4bfe;
+  --ab-secondary-color: #be74f9;
+  --ab-tertiary-color: #e2bdff;
+  --ab-quaternary-color: #f5e8ff;
+  --ab-hover-color: #a530ff;
+  --ab-click-color: #8e25df;
+  --ab-focus-color: #2d5bff;
+}
