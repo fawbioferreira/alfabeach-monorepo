@@ -16,7 +16,8 @@
     "baseUrl": ".",
     "paths": {
       "@alfabeach/button": ["libs/button/src/index.ts"],
-      "@alfabeach/ds-storybook": ["libs/storybook-host/src/index.ts"]
+      "@alfabeach/ds-storybook": ["libs/storybook-host/src/index.ts"],
+      "@alfabeach/input": ["libs/input/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]
