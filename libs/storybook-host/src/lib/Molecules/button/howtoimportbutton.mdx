@@ -1,0 +1,21 @@
+import { Meta, Source } from '@storybook/blocks';
+
+import * as ButtonStories from './button.component.stories';
+
+<Meta of={ButtonStories} />
+
+# Importing button component
+
+Import the button component in your Angular app:
+
+```ts
+import { ButtonComponent } from '@alfabech/button';
+```
+
+Utilize the html tag:
+
+<Source />
+
+Then the button should render in your app:
+
+<Canvas of={ButtonStories.PrimaryButton} layout="centered" sourceState="none" />

@@ -15,15 +15,15 @@ export class ButtonComponent {
   @Input() text = "";
 
   /**
-   * Define variante do botão.
+   * Defines the variant of the button.
    */
   @Input() variant: Variant = 'primary';
   /**
-   * Define se o botão está desabilitado.
+   * Defines if the button is disabled.
    */
   @Input() disabled = false;
   /**
-   * Define o tema do botão.
+   * Defines the theme of the button.
    */
   @Input() theme: Theme = 'blue';
 
