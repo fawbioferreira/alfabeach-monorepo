@@ -12,7 +12,7 @@ type Theme = 'blue' | 'violet';
   styleUrl: './button.component.css',
 })
 export class ButtonComponent {
-  @Input() text = "";
+  @Input() text = '';
 
   /**
    * Defines the variant of the button.
