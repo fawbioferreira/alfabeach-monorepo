@@ -1,1 +1,4 @@
-<p>typography works!</p>
+<ng-template #template>
+  <ng-content></ng-content>
+</ng-template>
+<ng-container *ngComponentOutlet="component; content: dynamicComponentContent; inputs: inputs"/>

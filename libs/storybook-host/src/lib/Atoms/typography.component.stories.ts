@@ -1,13 +1,19 @@
-import type { Meta, StoryObj } from '@storybook/angular';
-import { TypographyComponent } from './typography.component';
+import { argsToTemplate, type Meta, type StoryObj } from '@storybook/angular';
+import { TypographyComponent } from '@alfabeach/typography';
 
 const meta: Meta<TypographyComponent> = {
   component: TypographyComponent,
-  title: 'TypographyComponent',
+  render: (args) => ({
+    props: args,
+    template: `<ab-typography ${argsToTemplate(args)}> Text </ab-typography>`
+  })
 };
 export default meta;
 type Story = StoryObj<TypographyComponent>;
 
 export const Primary: Story = {
-  args: {},
+  args: {
+    variant: 'title1',
+    size: 'xs'
+  },
 };
