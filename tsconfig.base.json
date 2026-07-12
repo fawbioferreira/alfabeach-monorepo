@@ -17,7 +17,8 @@
     "paths": {
       "@alfabeach/button": ["libs/ui/button/src/index.ts"],
       "@alfabeach/ds-storybook": ["libs/storybook-host/src/index.ts"],
-      "@alfabeach/input": ["libs/ui/input/src/index.ts"]
+      "@alfabeach/input": ["libs/ui/input/src/index.ts"],
+      "@alfabeach/typography": ["libs/ui/typography/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]
