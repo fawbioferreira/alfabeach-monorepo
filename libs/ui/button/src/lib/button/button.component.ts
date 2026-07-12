@@ -1,5 +1,6 @@
 import { Component, Input } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { TypographyComponent } from '@alfabeach/typography';
 
 type Variant = 'primary' | 'secondary' | 'tertiary';
 type Theme = 'blue' | 'violet';
@@ -7,13 +8,11 @@ type Theme = 'blue' | 'violet';
 @Component({
   selector: 'ab-button',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, TypographyComponent],
   templateUrl: './button.component.html',
   styleUrl: './button.component.css',
 })
 export class ButtonComponent {
-  @Input() text = '';
-
   /**
    * Defines the variant of the button.
    */

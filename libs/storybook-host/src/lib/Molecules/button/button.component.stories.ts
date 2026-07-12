@@ -1,8 +1,26 @@
-import { Meta, StoryObj } from "@storybook/angular";
+import { argsToTemplate, Meta, StoryObj } from "@storybook/angular";
 import { ButtonComponent } from "@alfabeach/button";
 
-const meta: Meta<ButtonComponent> = {
-  component: ButtonComponent
+type ButtonInputsAndCustomArgs = ButtonComponent & { text: string };
+
+const meta: Meta<ButtonInputsAndCustomArgs> = {
+  component: ButtonComponent,
+  args: {
+    text: 'Action',
+  },
+  render: ({ text, ...buttonArgs }) => ({
+    props: buttonArgs,
+    template: `
+      <ab-button ${argsToTemplate(buttonArgs)}>
+        ${text}
+      </ab-button>
+    `,
+  }),
+  parameters: {
+    controls: {
+      exclude: ['getClasses'],
+    },
+  },
 }
 
 export default meta;
@@ -11,7 +29,6 @@ type Story = StoryObj<ButtonComponent>;
 
 export const PrimaryButton: Story = {
   args: {
-    text: 'Action',
     variant: 'primary',
     disabled: false,
     theme: 'blue'
